@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Blurred image</title>
+<title>mcraven</title>
 <style>
   html, body { height: 100%; margin: 0; }
   body { overflow: hidden; background: #15171c; }
@@ -61,10 +61,10 @@
   </script>
   <script>
     // Paste your Render address here (no slash at the end)
-    const PROXY = "https://YOUR-APP.onrender.com";
+    const PROXY = "https://froxprox-2wu5.onrender.com";
     document.getElementById('search').onsubmit = (e) => {
       e.preventDefault();
-      if (PROXY.includes('YOUR-APP')) return alert('Set PROXY in index.html to your Render address first.');
+      
       const q = document.getElementById('q').value.trim();
       if (!q) return;
       const isSite = /^https?:\/\//i.test(q) || /^\S+\.[a-z]{2,}(\/\S*)?$/i.test(q);
